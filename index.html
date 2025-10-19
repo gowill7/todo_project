@@ -1,19 +1,188 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Todo List</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css" integrity="sha512-1PKOgIY59xJ8Co8+NE6FZ+LOAZKjy+KY8iq0G4B3CyeY6wYHN3yt9PW0XpSriVlkMXe40PTKnXrLnZ9+fkDaog==" crossorigin="anonymous" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Portfolio Website</title>
 </head>
 <body>
-    <h1>todos</h1>
-    <form id="form">
-        <input type="text" class="input" id="input"
-        placeholder="Enter your todo" autocomplete="off">
+    <header>
+        <a href="#" class="logo">Gowill</a>
+        <nav>
+            <a href="#home" class="active">Home</a>
+            <a href="#services">Services</a>
+            <a href="#skills">Skills</a>
+            <a href="#education">Education</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <section class="home" id="home">
+        <div class="home-img">
+            <img src="gw.PNG" alt="">
+        </div>
+        <div class="home-content">
+            <h1>Hi, It's <span>Gowill</span></h1>
+            <h3 class="typing-text">I'm a<span></h3>
+            <p>highly motivated and detail-oriented Frontend Developer Intern with a strong foundation in JavaScript, React.js, and modern frontend development practices. Passionate about building responsive, user-friendly, and visually appealing web applications. Eager to contribute to innovative projects, collaborate with cross-functional teams, and enhance technical skills in a professional environment.</p>
+        </div>
+        <div class="social-icon">
+            <a href="https://ng.linkedin.com/in/godswill-okpor-3b0280197" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://github.com/yourgithub" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://www.instagram.com/gowill77/?hl=en" target="_blank"><i class="fab fa-instagram"></i></a>
+        </div>
+    </section>
+    <section id="services" class="services">
+    <h2>My Services</h2>
+    <div class="service-list">
+        <div class="service">
+        <h3>Frontend Development Internship</h3>
+        <p>
+            As a passionate frontend developer intern, I specialize in crafting 
+            responsive, user-friendly, and visually appealing web interfaces. 
+            I build clean, maintainable code using <strong>HTML, CSS, JavaScript, 
+            and React.js</strong>, ensuring performance and accessibility across all devices.
+        </p>
+        <ul>
+            <li>Responsive Web Design</li>
+            <li>React.js Component Development</li>
+            <li>Cross-browser Compatibility</li>
+            <li>UI/UX Enhancement & Optimization</li>
+        </ul>
+        <a href="#contact" class="service-btn">Hire Me</a>
+        </div>
 
-        <ul class="todos" id="todos"></ul>
-    </form>
+        <div class="service">
+        <h3>Website Maintenance & Updates</h3>
+        <p>
+            I assist teams in improving existing websites by optimizing code, 
+            fixing bugs, and implementing new UI features that align with 
+            current design trends and usability standards.
+        </p>
+        <ul>
+            <li>UI Redesign Implementation</li>
+            <li>Version Control with Git/GitHub</li>
+        </ul>
+        <a href="#contact" class="service-btn">Let’s Collaborate</a>
+        </div>
+    </div>
+    </section>
+        <section id="skills" class="skills">
+        <h2>My Skills</h2>
+        <div class="skills-container">
 
-    <small>left click to toggle completed. <br> Right click to delete todo</small>
+            <div class="skill-category">
+            <h3>Technical Skills</h3>
+            <ul>
+                <li><strong>HTML5</strong> – Semantic markup and accessibility best practices</li>
+                <li><strong>CSS3</strong> – Responsive layouts, Flexbox, Grid, and animations</li>
+                <li><strong>JavaScript (ES6+)</strong> – DOM manipulation, API integration, and modern syntax</li>
+                <li><strong>React.js</strong> – Component-based architecture and state management</li>
+                <li><strong>Git & GitHub</strong> – Version control, collaboration, and project deployment</li>
+                <li><strong>Responsive Design</strong> – Optimized user experiences across devices</li>
+            </ul>
+            </div>
+
+            <div class="skill-category">
+            <h3>Soft Skills</h3>
+            <ul>
+                <li>Problem-Solving and Debugging</li>
+                <li>Attention to Detail</li>
+                <li>Team Collaboration</li>
+                <li>Time Management and Adaptability</li>
+                <li>Continuous Learning and Curiosity</li>
+                <li>Communication and Presentation Skills</li>
+            </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="education" class="education">
+        <h2>Education & Certifications</h2>
+        <div class="education-container">
+            <div class="education-item">
+            <h3>Delta State University of Science and Technology</h3>
+            <p><strong>Location:</strong> Delta State, Nigeria — <em>2018</em></p>
+            <p><strong>Degree:</strong> Bachelor in Library and Information Science (B.Ed.)</p>
+            </div>
+
+            <div class="education-item">
+            <h3>Nelson Nin College</h3>
+            <p><strong>Location:</strong> Lagos, Nigeria — <em>2012</em></p>
+            <p><strong>Qualification:</strong> Senior School Certificate (WAEC/NECO, Science)</p>
+            </div>
+
+            <div class="education-item">
+            <h3>Certifications</h3>
+            <p><strong>Platform:</strong> Coursera</p>
+            <ul>
+                <li>Introduction to Frontend Development</li>
+                <li>Basic Information Literacy</li>
+                <li>HTML and CSS In-Depth</li>
+                <li>Programming with JavaScript</li>
+                <li>Advanced React</li>
+            </ul>
+            <p><strong>Accreditation:</strong> Teachers Registration Council of Nigeria (TRCN)</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2>My Projects</h2>
+        <div class="project-list">
+            <div class="project">
+            <h3>Portfolio Website</h3>
+            <p>A responsive site built with HTML, CSS, and JS.</p>
+            <a href="https://github.com/gowill7?tab=repositories" target="_blank">View Project</a>
+            </div>
+
+            <div class="project">
+            <h3>Restraurant Website</h3>
+            <p>A responsive site built with React and JSX.</p>
+            <a href="https://gowill-restraurant.vercel.app/" target="_blank">View Project</a>
+            </div>
+
+            <div class="project">
+            <h3>School Website</h3>
+            <p>React.js-based school university</p>
+            <a href="https://educity-opal.vercel.app/" target="_blank">View Project</a>
+            </div>
+        </div>
+    </section>
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+            <p>
+                I’m always open to discussing new projects, creative ideas, or
+                opportunities to collaborate. Whether you’d like to work together,
+                ask a question, or just say hello — feel free to reach out!
+            </p>
+
+            <ul>
+                <li><strong>Email:</strong> <a href="mailto:helpcorps7@gmail.com">helpcorps7@gmail.com</a></li>
+                <li><strong>Phone:</strong> +234 7012 719 377</li>
+                <li><strong>Location:</strong> Lagos, Nigeria</li>
+            </ul>
+
+            <div class="contact-socials">
+                <a href="https://ng.linkedin.com/in/godswill-okpor-3b0280197" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/yourgithub" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.instagram.com/gowill77/?hl=en" target="_blank"><i class="fab fa-instagram"></i></a>
+            </div>
+            </div>
+
+            <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
     <script src="script.js"></script>
 </body>
 </html>
